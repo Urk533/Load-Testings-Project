@@ -1,0 +1,15 @@
+# JMeter run artifacts
+*.jtl
+jmeter.log
+report/
+report*/
+
+# Runtime data written by the test itself (regenerated every run)
+jmeter-data/enrolled_*.csv
+jmeter-data/activated_*.csv
+jmeter-data/loaded_*.csv
+jmeter-data/linked_*.csv
+jmeter-data/finalized_*.csv
+
+# OS noise
+.DS_Store

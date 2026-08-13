@@ -28,6 +28,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/cooperative/all</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">GET</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -252,6 +254,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/member/all</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">GET</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -476,6 +480,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/user/all</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">GET</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -700,6 +706,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/cooperative/lookup</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">GET</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -939,6 +947,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/cooperative/lookup</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">GET</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -1162,7 +1172,7 @@
           <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
             <stringProp name="delimiter">,</stringProp>
             <stringProp name="fileEncoding"></stringProp>
-            <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/cooperatives.csv</stringProp>
+            <stringProp name="filename">jmeter-data/cooperatives.csv</stringProp>
             <boolProp name="ignoreFirstLine">false</boolProp>
             <boolProp name="quotedData">false</boolProp>
             <boolProp name="recycle">true</boolProp>
@@ -1190,6 +1200,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/cooperative/balance_inquiry/${coop_id}</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">GET</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -1398,7 +1410,7 @@
           <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
             <stringProp name="delimiter">,</stringProp>
             <stringProp name="fileEncoding"></stringProp>
-            <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/cooperative_balancesheet.csv</stringProp>
+            <stringProp name="filename">jmeter-data/cooperative_balancesheet.csv</stringProp>
             <boolProp name="ignoreFirstLine">false</boolProp>
             <boolProp name="quotedData">false</boolProp>
             <boolProp name="recycle">true</boolProp>
@@ -1428,6 +1440,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/cooperative/balance_inquiry/015741af-9920-4011-80bf-56bd742516b2</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">GET</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -1652,6 +1666,8 @@
           <stringProp name="HTTPSampler.path">/api/v1/cooperative/enroll</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -1697,7 +1713,7 @@ def cooperativeType = vars.get(&quot;cooperative_type&quot;)
 def cooperativeCode = vars.get(&quot;cooperative_code&quot;)
 def cooperativeEmail = vars.get(&quot;cooperative_email&quot;)
 
-def file = new File(&quot;/Users/nif/Testings/Load Testings/jmeter-data/enrolled_cooperative_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/enrolled_cooperative_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -1737,7 +1753,7 @@ synchronized(this.class) {
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config">
-          <stringProp name="filename">/Users/nif/Testings/Load Testings/jmeter-data/cooperatives_kyc.csv</stringProp>
+          <stringProp name="filename">jmeter-data/cooperatives_kyc.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -1965,9 +1981,11 @@ synchronized(this.class) {
         <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="HTTP Request">
           <stringProp name="HTTPSampler.domain">middleware.nifn.org.np</stringProp>
           <stringProp name="HTTPSampler.protocol">https</stringProp>
-          <stringProp name="HTTPSampler.path">//api/v1/wallet/create</stringProp>
+          <stringProp name="HTTPSampler.path">/api/v1/wallet/create</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -2003,7 +2021,7 @@ def cooperativeEmail = vars.get(&quot;cooperative_email&quot;)
 
 def walletUrl = vars.get(&quot;walletUrl&quot;)
 
-def file = new File(&quot;/Users/nif/Testings/Load Testings/jmeter-data/activated_cooperative_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/activated_cooperative_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -2033,7 +2051,7 @@ synchronized(this.class) {
           <hashTree/>
         </hashTree>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config">
-          <stringProp name="filename">/Users/nif/Testings/Load Testings/jmeter-data/enrolled_cooperative_data.csv</stringProp>
+          <stringProp name="filename">jmeter-data/enrolled_cooperative_data.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -2271,6 +2289,8 @@ synchronized(this.class) {
           <stringProp name="HTTPSampler.path">/api/v1/member/enroll</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -2314,7 +2334,7 @@ def accountNumber = vars.get(&quot;account_number&quot;)
 def cooperativeName = vars.get(&quot;cooperative_name&quot;)
 def cooperativeId = vars.get(&quot;cooperative_id&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/enrolled_member_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/enrolled_member_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -2352,7 +2372,7 @@ synchronized(this.class) {
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/members_kyc.csv</stringProp>
+          <stringProp name="filename">jmeter-data/members_kyc.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -2584,6 +2604,8 @@ synchronized(this.class) {
           <stringProp name="HTTPSampler.path">/api/v1/member/activate</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -2620,7 +2642,7 @@ def citizenshipNumber = vars.get(&quot;citizenship_number&quot;)
 
 def walletUrl = vars.get(&quot;walletUrl&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/activated_member_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/activated_member_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -2678,7 +2700,7 @@ synchronized(this.class) {
         </HeaderManager>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/enrolled_member_data.csv</stringProp>
+          <stringProp name="filename">jmeter-data/enrolled_member_data.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -2893,6 +2915,8 @@ synchronized(this.class) {
           <stringProp name="HTTPSampler.path">/api/v1/member/load-wallet</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -2922,7 +2946,7 @@ synchronized(this.class) {
             <stringProp name="cacheKey">true</stringProp>
             <stringProp name="filename"></stringProp>
             <stringProp name="parameters"></stringProp>
-            <stringProp name="script">def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/loaded_member_wallet_data.csv&quot;)
+            <stringProp name="script">def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/loaded_member_wallet_data.csv&quot;)
 
 if (!file.exists()) {
 
@@ -2955,7 +2979,7 @@ file.append(
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/activated_member_data.csv</stringProp>
+          <stringProp name="filename">jmeter-data/activated_member_data.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -3187,6 +3211,8 @@ file.append(
           <stringProp name="HTTPSampler.path">/api/v1/user/signup</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -3232,7 +3258,7 @@ def walletAddressId = vars.get(&quot;walletAddressId&quot;)
 def isFirstLogin = vars.get(&quot;isFirstLogin&quot;)
 def balance = vars.get(&quot;balance&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/enrolled_wallet_user_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/enrolled_wallet_user_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -3275,7 +3301,7 @@ synchronized(this.class) {
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/wallet_users_kyc.csv</stringProp>
+          <stringProp name="filename">jmeter-data/wallet_users_kyc.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -3507,6 +3533,8 @@ synchronized(this.class) {
           <stringProp name="HTTPSampler.path">/api/v1/user/link-account</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -3551,7 +3579,7 @@ def memberName = vars.get(&quot;linkedMemberName&quot;)
 
 def accountNumber = vars.get(&quot;account_number&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/linked_coop_account_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/linked_coop_account_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -3592,7 +3620,7 @@ synchronized(this.class) {
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/link_account_kyc.csv</stringProp>
+          <stringProp name="filename">jmeter-data/link_account_kyc.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -3824,6 +3852,8 @@ synchronized(this.class) {
           <stringProp name="HTTPSampler.path">/api/v1/member/${member_id}/link-finalize</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">PATCH</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -3865,7 +3895,7 @@ def accountNumber = vars.get(&quot;account_number&quot;)
 def status = vars.get(&quot;linkStatus&quot;)
 def message = vars.get(&quot;linkMessage&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/finalized_link_coop_member_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/finalized_link_coop_member_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -3908,7 +3938,7 @@ synchronized(this.class) {
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/linked_coop_account_data.csv</stringProp>
+          <stringProp name="filename">jmeter-data/linked_coop_account_data.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -4140,6 +4170,8 @@ synchronized(this.class) {
           <stringProp name="HTTPSampler.path">/api/v1/user/load-wallet</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -4190,7 +4222,7 @@ def loadedAmount = vars.get(&quot;loadedAmount&quot;)
 def status = vars.get(&quot;loadStatus&quot;)
 def message = vars.get(&quot;loadMessage&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/loaded_user_wallet_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/loaded_user_wallet_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -4234,7 +4266,7 @@ synchronized(this.class) {
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/finalized_link_coop_member_data.csv</stringProp>
+          <stringProp name="filename">jmeter-data/finalized_link_coop_member_data.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -4466,6 +4498,8 @@ synchronized(this.class) {
           <stringProp name="HTTPSampler.path">/api/v1/user/transfer</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -4512,7 +4546,7 @@ def success = vars.get(&quot;transferSuccess&quot;)
 def transactionId = vars.get(&quot;transactionId&quot;)
 def paymentId = vars.get(&quot;paymentId&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/wallet_to_wallet_transfer_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/wallet_to_wallet_transfer_data.csv&quot;)
 
 synchronized(this.class){
 
@@ -4549,7 +4583,7 @@ synchronized(this.class){
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/wallet_to_wallet_transfer_kyc.csv</stringProp>
+          <stringProp name="filename">jmeter-data/wallet_to_wallet_transfer_kyc.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -4781,6 +4815,8 @@ synchronized(this.class){
           <stringProp name="HTTPSampler.path">/api/v1/user/transfer</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -4833,7 +4869,7 @@ def success = vars.get(&quot;transferSuccess&quot;)
 def transactionId = vars.get(&quot;transactionId&quot;)
 def paymentId = vars.get(&quot;paymentId&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/wallet_to_member_transfer_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/wallet_to_member_transfer_data.csv&quot;)
 
 synchronized(this.class){
 
@@ -4875,7 +4911,7 @@ synchronized(this.class){
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/wallet_to_member_transfer_kyc.csv</stringProp>
+          <stringProp name="filename">jmeter-data/wallet_to_member_transfer_kyc.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -5107,6 +5143,8 @@ synchronized(this.class){
           <stringProp name="HTTPSampler.path">/api/v1/cooperative/transfer</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -5152,7 +5190,7 @@ def internalStatus = vars.get(&quot;internalStatus&quot;)
 def status = vars.get(&quot;transferStatus&quot;)
 def message = vars.get(&quot;transferMessage&quot;)
 
-def file = new File(&quot;/home/utsav/Project/Load Testings/jmeter-data/coop_to_coop_transfer_data.csv&quot;)
+def file = new File(org.apache.jmeter.services.FileServer.getFileServer().getBaseDir(), &quot;jmeter-data/coop_to_coop_transfer_data.csv&quot;)
 
 synchronized(this.class) {
 
@@ -5196,7 +5234,7 @@ synchronized(this.class) {
         </DebugSampler>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/coop_to_coop_transfer_kyc.csv</stringProp>
+          <stringProp name="filename">jmeter-data/coop_to_coop_transfer_kyc.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -5465,6 +5503,8 @@ synchronized(this.class) {
             <stringProp name="HTTPSampler.path">/api/v1/cooperative/enroll</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">POST</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout">5000</stringProp>
+          <stringProp name="HTTPSampler.response_timeout">60000</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
             <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
             <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
@@ -5692,7 +5732,7 @@ synchronized(this.class) {
         </ResultCollector>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
-          <stringProp name="filename">/home/utsav/Project/Load Testings/jmeter-data/cooperatives_999.csv</stringProp>
+          <stringProp name="filename">jmeter-data/cooperatives_999.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames"></stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
